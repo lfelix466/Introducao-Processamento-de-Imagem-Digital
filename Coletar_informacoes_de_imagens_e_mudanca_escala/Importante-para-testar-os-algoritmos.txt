@@ -1,0 +1,5 @@
+Cada algoritmo possui os parametros abaixo.
+Ajuste esses parametros testar outras configurações dos algoritmos.
+###Parametros de exemplo#####
+escala = 0.5
+angulo = 0  # graus
